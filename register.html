@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register &amp; Join a Club — ULAB Clubs</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script defer src="./assets/app.js"></script>
+</head>
+<body class="has-slideshow" data-page="register">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="./images/ortfolio-ulab-460x295.png" alt="ULAB Logo" class="brand-logo">
+        <span class="brand-title">ULAB Club Membership</span>
+      </a>
+      <nav class="site-nav" id="siteNav"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="auth-card">
+      <div id="registerErrors" class="card error" hidden></div>
+
+      <form class="card" id="registerForm" novalidate>
+        <h2>Create Account &amp; Join a Club</h2>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="field">
+          <label for="email">ULAB Email</label>
+          <input type="email" id="email" name="email" placeholder="student@ulab.edu.bd" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" minlength="6" placeholder="At least 6 characters" required>
+        </div>
+        <div class="field">
+          <label for="club_id">Select Club</label>
+          <select id="club_id" name="club_id" required>
+            <option value="">-- Choose a club --</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button class="btn" type="submit">Create Account &amp; Join</button>
+          <a class="btn outline" href="login.html">Already registered?</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="currentYear"></span> ULAB – Club Membership Portal</small>
+  </footer>
+</body>
+</html>
